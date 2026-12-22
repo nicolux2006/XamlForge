@@ -73,3 +73,7 @@ XamlForge uses .NET 10 / WPF and AvalonEdit 6.3.1.120. NuGet versions are specif
 Third-party license and notice files are retained in `THIRD-PARTY-NOTICES.md` and `third-party-licenses`, and included in application packages. Preserve these files in the MSI when redistributing the application or its dependencies.
 
 No license has been selected for XamlForge's own source code yet. The dependency license texts apply to their respective components.
+
+## Contact
+
+[contact@nicolux2006.at](mailto:contact@nicolux2006.at)
